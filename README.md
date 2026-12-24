@@ -1,3 +1,5 @@
+**Welcome to my machine learning note repository!**
+
 This is a notebook repo written for studying the textbooks Machine Learning with Python by Sebastian & Dive into Deep Learning by Aston Zhang & Mu Li
 
 Note: 
